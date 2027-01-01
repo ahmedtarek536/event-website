@@ -7,7 +7,7 @@ export const EVENT_CATEGORIES: EventCategory[] = [
     name: "Corporate Events",
     shortDescription:
       "Executive summits, product launches, gala dinners, and company retreats engineered with precision.",
-    coverImage: "/images/categories/corporate.webp",
+    coverImage: "/images/categories/corporate-stage.webp",
     iconName: "Briefcase",
     featured: true,
   },
@@ -17,7 +17,7 @@ export const EVENT_CATEGORIES: EventCategory[] = [
     name: "Conferences & Exhibitions",
     shortDescription:
       "Large-scale conventions, trade expos, keynote stages, and multi-track delegate logistics.",
-    coverImage: "/images/categories/conference.webp",
+    coverImage: "/images/categories/conference-expo.webp",
     iconName: "Presentation",
     featured: true,
   },
@@ -27,7 +27,7 @@ export const EVENT_CATEGORIES: EventCategory[] = [
     name: "Weddings & Engagements",
     shortDescription:
       "Bespoke luxury weddings, Nile-side receptions, stage design, and full-day coordination.",
-    coverImage: "/images/categories/wedding.webp",
+    coverImage: "/images/categories/wedding-pyramids.webp",
     iconName: "Heart",
     featured: true,
   },
@@ -87,7 +87,7 @@ export const EVENT_CATEGORIES: EventCategory[] = [
     name: "University & Graduation Events",
     shortDescription:
       "Memorable commencement ceremonies, senior galas, and student union showcases.",
-    coverImage: "/images/categories/graduation.webp",
+    coverImage: "/images/categories/graduation-ceremony.webp",
     iconName: "GraduationCap",
     featured: true,
   },

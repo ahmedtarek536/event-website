@@ -9,17 +9,17 @@ export function HeroSection() {
       {/* Background Image with Refined Editorial Scrim */}
       <div className="absolute inset-0">
         <Image
-          src="/images/hero-corporate-venue.jpg"
-          alt="Contemporary corporate event venue with a presentation stage and panoramic windows"
+          src="/images/hero-ncc-sunset-hd.webp"
+          alt="NCC Global Events outdoor gala stage overlooking the Giza pyramids at dusk"
           fill
           priority
-          sizes="100vw"
-          className="object-cover object-[65%_center] lg:object-center"
+          unoptimized
+          className="object-cover object-[70%_center] lg:object-center"
         />
-        {/* Keep the headline legible against the bright windows. */}
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-dark/95 via-navy-dark/75 to-navy-dark/30" />
+        {/* Keep text legible while preserving the stage and skyline. */}
+        <div className="absolute inset-0 bg-gradient-to-r from-navy-dark/75 via-navy-dark/35 to-transparent max-lg:from-navy-dark/80 max-lg:via-navy-dark/55 max-lg:to-navy-dark/25" />
         {/* Subtle bottom anchor for credibility strip */}
-        <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-navy-dark/90 via-navy-dark/40 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-navy-dark/75 via-navy-dark/25 to-transparent" />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8 lg:py-36">
