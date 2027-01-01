@@ -168,7 +168,7 @@ export function Footer() {
         {/* Bottom Copyright */}
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs text-slate-400 sm:flex-row">
           <p>
-            © {new Date().getFullYear()} NCC Global Events. All rights reserved.
+            © 2027 NCC Global Events. All rights reserved.
           </p>
           <p>
             Event Planning &amp; Management across Cairo, Giza, Alexandria &amp; the Red Sea.
